@@ -1,1 +1,3 @@
-Welcome to the VisualProgrammer wiki!
+# Projects
+- [[VisualProgrammer.Core]]
+- [[VisualProgrammer.Blazor]]
