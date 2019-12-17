@@ -1,0 +1,1 @@
+The `VisualProgram` is the main unit of work in the Core. The program stores all the [[Nodes]] that are currently added, the defined [[Variables]] (and their values) and can generate compiled `System.Action`s for the methods.
